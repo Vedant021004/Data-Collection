@@ -1,7 +1,7 @@
 ...
 #  Mastering `pandas.read_csv()` – From Beginner to Data Engineer
 
-## 📌 Why `read_csv()` Matters
+## 📌 Why `read_csv()` Matters...
 
 Every Data Analyst, Data Scientist, ML Engineer, and Data Engineer starts with one thing:
 
